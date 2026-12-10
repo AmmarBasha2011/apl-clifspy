@@ -1,20 +1,20 @@
 {
-  "name": "clifspy",
-  "package": "clifspy",
-  "version": "1.0.0",
-  "title": "مكتبة clifspy للغة APL",
-  "description": "مكتبة clifspy للغة APL. كلمات عربية للغة APL تلف حزمة clifspy.",
-  "entry": "clifspy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "clifspy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "clifspy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-clifspy"
+ "name": "clifspy",
+ "package": "clifspy",
+ "version": "1.0.0",
+ "title": "مكتبة clifspy للغة APL",
+ "description": "معالجة بيانات مسح Coma Legacy بأسماء عربية: حلّ الإحداثيات الفلكية وتقطيع الصور.",
+ "entry": "clifspy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "clifspy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "clifspy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-clifspy"
 }
